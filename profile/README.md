@@ -2,7 +2,9 @@
 
 ![Abstract illustration for Declaro](assets/cover.png)
 
-Public-sector engineering, built with care.
+Commercial software engineering for customs declaration preparation.
+
+A focused product built with NDDev.
 
 [Visit NDDev](https://nddev.ai)
 
